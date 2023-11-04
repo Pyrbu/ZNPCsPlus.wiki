@@ -1,4 +1,4 @@
-#### Thank you for using ZNPCsPlus
+Thank you for using ZNPCsPlus
 
 [![](https://img.shields.io/bstats/players/18244?style=plastic&label=bStats%20Players)](https://bstats.org/plugin/bukkit/ZNPCsPlus/18244/) 
 [![](https://img.shields.io/bstats/servers/18244?style=plastic&label=bStats%20Servers)](https://bstats.org/plugin/bukkit/ZNPCsPlus/18244/) 
