@@ -1,6 +1,6 @@
-# Minecraft Plugin Wiki
+# ZNPCsPlus Wiki
 
-Welcome to the documentation for our Minecraft plugin!
+Welcome to the documentation for ZNPCsPlus!
 
 - [**Home**](Home): Introduction and Overview
 - [**Setup**](Setup): Installation and Configuration
