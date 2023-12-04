@@ -1,5 +1,7 @@
 # Welcome to the ZNPCsPlus Wiki!
 
+**Note: This wiki is for version 2.0.0 and above only**
+
 - [**Home**](Home): Introduction and Overview
 - [**Setup**](Setup): Installation and Configuration
 - [**Converting**](Converting): Migrating from Older Versions or Other Plugins
