@@ -236,7 +236,7 @@ Sets a property for the specified NPC to the specified value. All Properties are
 **Example:**
 - `/npc property set my_npc dinnerbone true` (Applies to all NPCs except Player and Ender Dragon)
 - `/npc property set zombie1 baby true` (Applies to Ageable NPCs)
-- `/npc property set farm_shop profession farmer` (Applies to Villager NPCs)
+- `/npc property set farm_shop villager_profession farmer` (Applies to Villager NPCs)
 
 ### `/npc property remove <id> <property>`
 
@@ -245,7 +245,7 @@ Removes a property from the specified NPC.
 **Example:**
 - `/npc property remove my_npc dinnerbone`
 - `/npc property remove zombie1 baby`
-- `/npc property remove farm_shop profession`
+- `/npc property remove farm_shop villager_profession`
 
 ## Action Command
 
