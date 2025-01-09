@@ -154,6 +154,8 @@ Adds a hologram line to the specified NPC.
 - `/npc holo add my_npc Hello, I am an NPC`
 - `/npc holo add npc1 &6Welcome to the server`
 
+Note: To add an empty hologram line, use `%blank%` as the text.
+
 ### `/npc holo additem <id>`
 
 Adds an item hologram to the specified NPC. This command allows you to display an item in the NPC's hologram.
@@ -184,6 +186,8 @@ Inserts a new hologram line at the specified position for the specified NPC.
 - `/npc holo insert my_npc 1 Welcome`
 - `/npc holo insert npc1 2 Goodbye`
 
+Note: To insert an empty hologram line, use `%blank%` as the text.
+
 ### `/npc holo insertitem <id> <line>`
 
 Inserts an item hologram at the specified position for the specified NPC.
@@ -199,6 +203,8 @@ Sets the text of a hologram line for the specified NPC.
 **Example:**
 - `/npc holo set my_npc 1 Hello`
 - `/npc holo set npc1 2 Welcome`
+
+Note: To set an empty hologram line, use `%blank%` as the text.
 
 ### `/npc holo setitem <id> <line>`
 
