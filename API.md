@@ -19,10 +19,12 @@ Add the following Maven dependency to your `pom.xml`:
 <dependency>
   <groupId>lol.pyr</groupId>
   <artifactId>znpcsplus-api</artifactId>
-  <version>2.1.0-SNAPSHOT</version>
+  <version>{version}</version>
   <scope>provided</scope>
 </dependency>
 ```
+
+Replace `{version}` with ![Version Badge](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Frepo.pyr.lol%2Fsnapshots%2Flol%2Fpyr%2Fznpcsplus-api%2Fmaven-metadata.xml&query=%2F%2Fmetadata%2Fversioning%2Flatest&style=plastic&label=%20)
 
 ## Gradle Repository
 For Gradle projects, add the following repository to your `build.gradle`:
@@ -37,8 +39,10 @@ maven {
 Add the following dependency to your `build.gradle`:
 
 ```gradle
-compileOnly "lol.pyr:znpcsplus-api:2.1.0-SNAPSHOT"
+compileOnly "lol.pyr:znpcsplus-api:{version}"
 ```
+
+Replace `{version}` with ![Version Badge](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Frepo.pyr.lol%2Fsnapshots%2Flol%2Fpyr%2Fznpcsplus-api%2Fmaven-metadata.xml&query=%2F%2Fmetadata%2Fversioning%2Flatest&style=plastic&label=%20)
 
 ## JavaDoc
 Explore the API structure of ZNPCsPlus by referring to the concise JavaDoc [here](https://repo.pyr.lol/javadoc/snapshots/lol/pyr/znpcsplus-api/2.0.0-SNAPSHOT)
