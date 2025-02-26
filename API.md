@@ -19,7 +19,7 @@ Add the following Maven dependency to your `pom.xml`:
 <dependency>
   <groupId>lol.pyr</groupId>
   <artifactId>znpcsplus-api</artifactId>
-  <version>2.0.0-SNAPSHOT</version>
+  <version>2.1.0-SNAPSHOT</version>
   <scope>provided</scope>
 </dependency>
 ```
@@ -37,7 +37,7 @@ maven {
 Add the following dependency to your `build.gradle`:
 
 ```gradle
-compileOnly "lol.pyr:znpcsplus-api:2.0.0-SNAPSHOT"
+compileOnly "lol.pyr:znpcsplus-api:2.1.0-SNAPSHOT"
 ```
 
 ## JavaDoc
