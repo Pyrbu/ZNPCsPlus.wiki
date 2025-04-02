@@ -278,9 +278,9 @@ Adds an action to the specified NPC. This command allows you to add an action to
 `<value>` is the value of the action. This can be a command, message, or server name depending on the action type.
 
 **Examples:**
-- `/npc action add consolecommand my_npc ANY_CLICK 5 0 "say Hello, I am an NPC"` (Executes the command "say Hello, I am an NPC" on any click)
-- `/npc action add message npc1 LEFT_CLICK 10 20 "Welcome to the server!"` (Sends a message "Welcome to the server!" to the player when the NPC is left-clicked)
-- `/npc action add playercommand shop_warp RIGHT_CLICK 5 0 "warp shop"` (Executes the command "warp shop" when the NPC is right-clicked)
+- `/npc action add consolecommand my_npc ANY_CLICK 5 0 say Hello, I am an NPC` (Executes the command `say Hello, I am an NPC` on any click)
+- `/npc action add message npc1 LEFT_CLICK 10 20 Welcome to the server!` (Sends a message `Welcome to the server!` to the player when the NPC is left-clicked)
+- `/npc action add playercommand shop_warp RIGHT_CLICK 5 0 warp shop` (Executes the command `warp shop` when the NPC is right-clicked)
 
 ### `/npc action clear <id>`
 
@@ -302,9 +302,9 @@ Deletes the action at the specified index from the specified NPC. The index is t
 Edits the action at the specified index for the specified NPC. This command allows you to modify the properties of an existing action.
 
 **Example:**
-- `/npc action edit my_npc 1 consolecommand ANY_CLICK 5 0 "msg %player_name% Hello, I am an NPC"`
-- `/npc action edit npc1 2 message LEFT_CLICK 10 20 "Welcome to the server!`"`
-- `/npc action edit shop_npc 3 playercommand ANY_CLICK 5 0 "warp shop"`
+- `/npc action edit my_npc 1 consolecommand ANY_CLICK 5 0 msg %player_name% Hello, I am an NPC`
+- `/npc action edit npc1 2 message LEFT_CLICK 10 20 Welcome to the server!``
+- `/npc action edit shop_npc 3 playercommand ANY_CLICK 5 0 warp shop`
 
 ### `/npc action list <id>`
 
