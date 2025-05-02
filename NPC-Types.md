@@ -119,14 +119,14 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** [`is_elder`](../wiki/Properties#is_elder)
+* **Available Properties:** [`is_elder`](../wiki/Properties#is_elder) (1.8-1.10), [`is_retracting_spikes`](../wiki/Properties#is_retracting_spikes)
 * **Default Properties:** None
 
 ### `horse`
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** [`horse_type`](../wiki/Properties#horse_type), [`horse_style`](../wiki/Properties#horse_style), [`horse_color`](../wiki/Properties#horse_color), [`horse_armor`](../wiki/Properties#horse_armor), [`chestplate`](../wiki/Properties#chestplate) (1.14+)
+* **Available Properties:** [`horse_type`](../wiki/Properties#horse_type), [`horse_style`](../wiki/Properties#horse_style), [`horse_color`](../wiki/Properties#horse_color), [`horse_armor`](../wiki/Properties#horse_armor), [`horse_armor`](../wiki/Properties#horse_armor) (1.8-1.13), [`chestplate`](../wiki/Properties#chestplate) (1.14+)
 * **Default Properties:** None
 
 ### `iron_golem`
@@ -140,7 +140,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** None
+* **Available Properties:** [`size`](../wiki/Properties#size)
 * **Default Properties:** None
 
 ### `mooshroom`
@@ -154,7 +154,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** None
+* **Available Properties:** [`ocelot_type`](../wiki/Properties#ocelot_type) (1.8-1.13), [`tamed`](../wiki/Properties#tamed) (1.8-1.13), [`sitting`](../wiki/Properties#sitting) (1.8-1.13)
 * **Default Properties:** None
 
 ### `pig`
@@ -189,7 +189,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting), [`skeleton_type`](../wiki/Properties#skeleton_type) (1.8-1.10)
 * **Default Properties:** None
 
 ### `skeleton_horse`
@@ -203,7 +203,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** None
+* **Available Properties:** [`size`](../wiki/Properties#size)
 * **Default Properties:** None
 
 ### `snow_golem`
@@ -252,7 +252,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** [`wolf_begging`](../wiki/Properties#wolf_begging), [`wolf_collar`](../wiki/Properties#wolf_collar), [`wolf_angry`](../wiki/Properties#wolf_angry)
+* **Available Properties:** [`wolf_begging`](../wiki/Properties#wolf_begging), [`wolf_collar`](../wiki/Properties#wolf_collar), [`wolf_angry`](../wiki/Properties#wolf_angry), [`tamed`](../wiki/Properties#tamed), [`sitting`](../wiki/Properties#sitting), [`wolf_variant`](../wiki/Properties#wolf_variant) (1.20.5+)
 * **Default Properties:** None
 
 ### `zombie`
@@ -294,21 +294,21 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.11+
-* **Available Properties:** None
+* **Available Properties:** [`has_chest`](../wiki/Properties#has_chest)
 * **Default Properties:** None
 
 ### `mule`
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.11+
-* **Available Properties:** None
+* **Available Properties:** [`has_chest`](../wiki/Properties#has_chest)
 * **Default Properties:** None
 
 ### `elder_guardian`
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.11+
-* **Available Properties:** None
+* **Available Properties:** [`is_retracting_spikes`](../wiki/Properties#is_retracting_spikes)
 * **Default Properties:** None
 
 ### `husk`
@@ -329,14 +329,14 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.11+
-* **Available Properties:** [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Available Properties:** [`entity_sitting`](../wiki/Properties#entity_sitting), [`spell`](../wiki/Properties#spell)
 * **Default Properties:** None
 
 ### `llama`
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.11+
-* **Available Properties:** [`carpet_color`](../wiki/Properties#carpet_color), [`llama_variant`](../wiki/Properties#llama_variant), [`body`](../wiki/Properties#body)
+* **Available Properties:** [`carpet_color`](../wiki/Properties#carpet_color), [`llama_variant`](../wiki/Properties#llama_variant), [`body`](../wiki/Properties#body), [`has_chest`](../wiki/Properties#has_chest)
 * **Default Properties:** None
 
 ### `vex`
@@ -371,14 +371,14 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.12+
-* **Available Properties:** [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Available Properties:** [`entity_sitting`](../wiki/Properties#entity_sitting), [`spell`](../wiki/Properties#spell)
 * **Default Properties:** None
 
 ### `parrot`
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.12+
-* **Available Properties:** [`parrot_variant`](../wiki/Properties#parrot_variant)
+* **Available Properties:** [`parrot_variant`](../wiki/Properties#parrot_variant), [`tamed`](../wiki/Properties#tamed), [`sitting`](../wiki/Properties#sitting)
 * **Default Properties:** None
 
 ### `cod`
@@ -406,7 +406,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.13+
-* **Available Properties:** None
+* **Available Properties:** [`size`](../wiki/Properties#size)
 * **Default Properties:** None
 
 ### `pufferfish`
@@ -441,7 +441,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.14+
-* **Available Properties:** [`cat_variant`](../wiki/Properties#cat_variant), [`cat_laying`](../wiki/Properties#cat_laying), [`cat_relaxed`](../wiki/Properties#cat_relaxed), [`cat_collar`](../wiki/Properties#cat_collar)
+* **Available Properties:** [`cat_variant`](../wiki/Properties#cat_variant), [`cat_laying`](../wiki/Properties#cat_laying), [`cat_relaxed`](../wiki/Properties#cat_relaxed), [`cat_collar`](../wiki/Properties#cat_collar), [`tamed`](../wiki/Properties#tamed), [`sitting`](../wiki/Properties#sitting)
 * **Default Properties:** None
 
 ### `fox`
@@ -455,7 +455,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.14+
-* **Available Properties:** [`panda_main_gene`](../wiki/Properties#panda_main_gene), [`panda_hidden_gene`](../wiki/Properties#panda_hidden_gene), [`panda_sneezing`](../wiki/Properties#panda_sneezing)
+* **Available Properties:** [`panda_main_gene`](../wiki/Properties#panda_main_gene), [`panda_hidden_gene`](../wiki/Properties#panda_hidden_gene), [`panda_sneezing`](../wiki/Properties#panda_sneezing), [`panda_eating`](../wiki/Properties#panda_eating) (1.8-1.14), [`panda_rolling`](../wiki/Properties#panda_rolling) (1.15+), [`panda_sitting`](../wiki/Properties#panda_sitting) (1.15+), [`panda_on_back`](../wiki/Properties#panda_on_back) (1.15+), [`hand`](../wiki/Properties#hand) (1.15+)
 * **Default Properties:** None
 
 ### `pillager`
@@ -476,7 +476,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.14+
-* **Available Properties:** [`llama_variant`](../wiki/Properties#llama_variant)
+* **Available Properties:** [`llama_variant`](../wiki/Properties#llama_variant), [`has_chest`](../wiki/Properties#has_chest)
 * **Default Properties:** None
 
 ### `wandering_trader`
@@ -504,14 +504,14 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.16+
-* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`piglin_baby`](../wiki/Properties#piglin_baby), [`piglin_charging_crossbow`](../wiki/Properties#piglin_charging_crossbow), [`piglin_dancing`](../wiki/Properties#piglin_dancing), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`piglin_baby`](../wiki/Properties#piglin_baby), [`piglin_charging_crossbow`](../wiki/Properties#piglin_charging_crossbow), [`piglin_dancing`](../wiki/Properties#piglin_dancing), [`entity_sitting`](../wiki/Properties#entity_sitting), [`piglin_immune_to_zombification`](../wiki/Properties#piglin_immune_to_zombification)
 * **Default Properties:** None
 
 ### `piglin_brute`
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.16+
-* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting), [`piglin_immune_to_zombification`](../wiki/Properties#piglin_immune_to_zombification)
 * **Default Properties:** None
 
 ### `strider`
@@ -616,5 +616,5 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.21.2+
-* **Available Properties:** [`creaking_active`](../wiki/Properties#creaking_active)
+* **Available Properties:** [`creaking_active`](../wiki/Properties#creaking_active), [`creaking_crumbling`](../wiki/Properties#creaking_crumbling)(1.21.4+)
 * **Default Properties:** None
