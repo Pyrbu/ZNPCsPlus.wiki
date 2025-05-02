@@ -12,13 +12,12 @@ Import NPCs from the ZNPCs plugin into ZNPCsPlus.
 Data is imported from `plugins/ServersNPC/data.json`.
 
 ### ZNPCsPlus Legacy:
+**Note: The data should have been imported automatically; please use this only if the data was not imported due to some reason.**
 ```markdown
 /npc storage import znpcsplus_legacy
 ```
 Import NPCs from the legacy version (1.0.8 and lower) of ZNPCsPlus into the current version.  
 Data is imported from `plugins/ZNPCsPlusLegacy/data.json`.
-
-**Note: The data should have been imported automatically; please use this only if the data was not imported due to some reason.**
 
 ### Citizens:
 ```markdown
