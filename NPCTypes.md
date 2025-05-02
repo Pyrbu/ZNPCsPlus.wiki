@@ -448,9 +448,163 @@
 * **Available Properties:** [`panda_main_gene`](../wiki/Properties#panda_main_gene), [`panda_hidden_gene`](../wiki/Properties#panda_hidden_gene), [`panda_sneezing`](../wiki/Properties#panda_sneezing)
 * **Default Properties:** None
 
-### `panda`
+### `pillager`
 
 * **Since Plugin Version:** v2.0.0
-* **Minecraft Versions:** 1.13+
+* **Minecraft Versions:** 1.14+
+* **Available Properties:** [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`pillager_charging`](../wiki/Properties#pillager_charging), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `ravager`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.14+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `trader_llama`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.14+
+* **Available Properties:** [`llama_variant`](../wiki/Properties#llama_variant)
+* **Default Properties:** None
+
+### `wandering_trader`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.14+
+* **Available Properties:** [`hand`](../wiki/Properties#hand)
+* **Default Properties:** None
+
+### `bee`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.15+
+* **Available Properties:** [`angry`](../wiki/Properties#angry), [`has_nectar`](../wiki/Properties#has_nectar)
+* **Default Properties:** None
+
+### `hoglin`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.16+
+* **Available Properties:** [`hoglin_immune_to_zombification`](../wiki/Properties#hoglin_immune_to_zombification)
+* **Default Properties:** None
+
+### `piglin`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.16+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`piglin_baby`](../wiki/Properties#piglin_baby), [`piglin_charging_crossbow`](../wiki/Properties#piglin_charging_crossbow), [`piglin_dancing`](../wiki/Properties#piglin_dancing), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `piglin_brute`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.16+
 * **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `strider`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.16+
+* **Available Properties:** [`strider_shaking`](../wiki/Properties#strider_shaking), [`strider_saddled`](../wiki/Properties#strider_saddled)
+* **Default Properties:** None
+
+### `zoglin`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.16+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `axolotl`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.17+
+* **Available Properties:** [`axolotl_variant`](../wiki/Properties#axolotl_variant), [`playing_dead`](../wiki/Properties#playing_dead)
+* **Default Properties:** None
+
+### `glow_squid`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.17+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `goat`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.17+
+* **Available Properties:** [`has_left_horn`](../wiki/Properties#has_left_horn), [`has_right_horn`](../wiki/Properties#has_right_horn)
+* **Default Properties:** None
+
+### `allay`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.19+
+* **Available Properties:** [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand)
+* **Default Properties:** None
+
+### `frog`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.19+
+* **Available Properties:** [`frog_variant`](../wiki/Properties#frog_variant), [`frog_target_npc`](../wiki/Properties#frog_target_npc)
+* **Default Properties:** None
+
+### `tadpole`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.19+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `warden`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.19+
+* **Available Properties:** [`warden_anger`](../wiki/Properties#warden_anger)
+* **Default Properties:** None
+
+### `sniffer`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.20+
+* **Available Properties:** [`sniffer_state`](../wiki/Properties#sniffer_state)
+* **Default Properties:** None
+
+### `camel`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.20+
+* **Available Properties:** [`bashing`](../wiki/Properties#bashing), [`camel_sitting`](../wiki/Properties#camel_sitting)
+* **Default Properties:** None
+
+### `armadillo`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.20.5+
+* **Available Properties:** [`armadillo_state`](../wiki/Properties#armadillo_state)
+* **Default Properties:** None
+
+### `bogged`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.21+
+* **Available Properties:** [`bogged_sheared`](../wiki/Properties#bogged_sheared), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `breeze`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.21+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `creaking`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.21.2+
+* **Available Properties:** [`creaking_active`](../wiki/Properties#creaking_active)
 * **Default Properties:** None
