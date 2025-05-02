@@ -179,7 +179,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
 * **Default Properties:** None
 
 ### `skeleton_horse`
@@ -222,4 +222,235 @@
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
 * **Available Properties:** [`hand`](../wiki/Properties#hand), [`villager_type`](../wiki/Properties#villager_type), [`villager_profession`](../wiki/Properties#villager_profession), [`villager_level`](../wiki/Properties#villager_level)
+* **Default Properties:** None
+
+### `witch`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.8+
+* **Available Properties:** [`hand`](../wiki/Properties#hand)
+* **Default Properties:** None
+
+### `wither`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.8+
+* **Available Properties:** [`invulnerable_time`](../wiki/Properties#invulnerable_time)
+* **Default Properties:** None
+
+### `wolf`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.8+
+* **Available Properties:** [`wolf_begging`](../wiki/Properties#wolf_begging), [`wolf_collar`](../wiki/Properties#wolf_collar), [`wolf_angry`](../wiki/Properties#wolf_angry)
+* **Default Properties:** None
+
+### `zombie`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.8+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `zombie_horse`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.8+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `zombified_piglin`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.8+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `shulker`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.9+
+* **Available Properties:** [`attach_direction`](../wiki/Properties#attach_direction), [`shield_height`](../wiki/Properties#shield_height), [`shulker_color`](../wiki/Properties#shulker_color)
+* **Default Properties:** None
+
+### `polar_bear`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.10+
+* **Available Properties:** [`polar_bear_standing`](../wiki/Properties#polar_bear_standing)
+* **Default Properties:** None
+
+### `donkey`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `mule`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `elder_guardian`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `husk`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `stray`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `evoker`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `llama`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`carpet_color`](../wiki/Properties#carpet_color), [`llama_variant`](../wiki/Properties#llama_variant), [`body`](../wiki/Properties#body)
+* **Default Properties:** None
+
+### `vex`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand)
+* **Default Properties:** None
+
+### `vindicator`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`celebrating`](../wiki/Properties#celebrating), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `wither_skeleton`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `zombie_villager`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.11+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `illusioner`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.12+
+* **Available Properties:** [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `parrot`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.12+
+* **Available Properties:** [`parrot_variant`](../wiki/Properties#parrot_variant)
+* **Default Properties:** None
+
+### `cod`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `dolphin`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** [`hand`](../wiki/Properties#hand)
+* **Default Properties:** None
+
+### `drowned`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
+* **Default Properties:** None
+
+### `phantom`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `pufferfish`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** [`puff_state`](../wiki/Properties#puff_state)
+* **Default Properties:** None
+
+### `salmon`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `tropical_fish`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** [`tropical_fish_pattern`](../wiki/Properties#tropical_fish_pattern), [`tropical_fish_body_color`](../wiki/Properties#tropical_fish_body_color), [`tropical_fish_pattern_color`](../wiki/Properties#tropical_fish_pattern_color)
+* **Default Properties:** None
+
+### `turtle`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** None
+* **Default Properties:** None
+
+### `cat`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.14+
+* **Available Properties:** [`cat_variant`](../wiki/Properties#cat_variant), [`cat_laying`](../wiki/Properties#cat_laying), [`cat_relaxed`](../wiki/Properties#cat_relaxed), [`cat_collar`](../wiki/Properties#cat_collar)
+* **Default Properties:** None
+
+### `fox`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.14+
+* **Available Properties:** [`hand`](../wiki/Properties#hand), [`fox_variant`](../wiki/Properties#fox_variant), [`fox_sitting`](../wiki/Properties#fox_sitting), [`fox_crouching`](../wiki/Properties#fox_crouching), [`fox_sleeping`](../wiki/Properties#fox_sleeping), [`fox_faceplanted`](../wiki/Properties#fox_faceplanted)
+* **Default Properties:** None
+
+### `panda`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.14+
+* **Available Properties:** [`panda_main_gene`](../wiki/Properties#panda_main_gene), [`panda_hidden_gene`](../wiki/Properties#panda_hidden_gene), [`panda_sneezing`](../wiki/Properties#panda_sneezing)
+* **Default Properties:** None
+
+### `panda`
+
+* **Since Plugin Version:** v2.0.0
+* **Minecraft Versions:** 1.13+
+* **Available Properties:** [`helmet`](../wiki/Properties#helmet), [`chestplate`](../wiki/Properties#chestplate), [`leggings`](../wiki/Properties#leggings), [`boots`](../wiki/Properties#boots), [`hand`](../wiki/Properties#hand), [`offhand`](../wiki/Properties#offhand), [`entity_sitting`](../wiki/Properties#entity_sitting)
 * **Default Properties:** None
