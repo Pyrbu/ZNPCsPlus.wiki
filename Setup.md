@@ -5,4 +5,6 @@
 4. Profit
 
 # Converting your data
-Not possible yet
+Data from 1.X versions of the plugin is automatically converted when you update to a newer version of ZNPCsPlus.
+
+If you're migrating from another NPC plugin, see the [Converting](../Converting) page for detailed instructions.
