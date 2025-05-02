@@ -1,5 +1,15 @@
 ## This page provides a list of all NPC types available in ZNPCsPlus, including their supported properties, default values, and version compatibility.
 
+### Common Properties
+* **1.8+:** [`fire`](../wiki/Properties#fire), [`invisible`](../wiki/Properties#invisible), [`silent`](../wiki/Properties#silent), [`look`](../wiki/Properties#look), [`look_distance`](../wiki/Properties#look_distance), [`look_return`](../wiki/Properties#look_return), [`view_distance`](../wiki/Properties#view_distance), [`potion_color`](../wiki/Properties#potion_color), [`potion_ambient`](../wiki/Properties#potion_ambient), [`display_name`](../wiki/Properties#display_name), [`permission_required`](../wiki/Properties#permission_required), [`player_knockback`](../wiki/Properties#player_knockback), [`player_knockback_exempt_permission`](../wiki/Properties#player_knockback_exempt_permission), [`player_knockback_distance`](../wiki/Properties#player_knockback_distance), [`player_knockback_vertical`](../wiki/Properties#player_knockback_vertical), [`player_knockback_horizontal`](../wiki/Properties#player_knockback_horizontal), [`player_knockback_cooldown`](../wiki/Properties#player_knockback_cooldown), [`player_knockback_sound`](../wiki/Properties#player_knockback_sound), [`player_knockback_sound_name`](../wiki/Properties#player_knockback_sound_name), [`player_knockback_sound_volume`](../wiki/Properties#player_knockback_sound_volume), [`player_knockback_sound_pitch`](../wiki/Properties#player_knockback_sound_pitch)
+* **1.9+:** [`glow`](../wiki/Properties#glow)
+* **1.14+:** [`pose`](../wiki/Properties#pose)
+* **1.17+:** [`shaking`](../wiki/Properties#shaking)
+* **Non `player`:** [`dinnerbone`](../wiki/Properties#dinnerbone)
+* **Living Entities (1.8+):** [`health`](../wiki/Properties#health), [`attribute_max_health`](../wiki/Properties#attribute_max_health)
+* **Ageable, [Zombie](#zombie) and [Zoglin](#zoglin):** [`baby`](../wiki/Properties#baby)
+* **[Horse](#horse), [Donkey](#donkey), [Mule](#mule), [Llama](#llama), [Trader Llama](#trader_llama), [Skeleton Horse](#skeleton_horse), [Zombie Horse](#zombie_horse), [Camel](#camel):** [`is_saddled`](../wiki/Properties#is_saddled), [`is_eating`](../wiki/Properties#is_eating), [`is_rearing`](../wiki/Properties#is_rearing), [`has_mouth_open`](../wiki/Properties#has_mouth_open)
+
 ### `player`
 
 * **Since Plugin Version:** v2.0.0
@@ -116,7 +126,7 @@
 
 * **Since Plugin Version:** v2.0.0
 * **Minecraft Versions:** 1.8+
-* **Available Properties:** [`horse_type`](../wiki/Properties#horse_type), [`horse_style`](../wiki/Properties#horse_style), [`horse_color`](../wiki/Properties#horse_color), [`horse_armor`](../wiki/Properties#horse_armor)
+* **Available Properties:** [`horse_type`](../wiki/Properties#horse_type), [`horse_style`](../wiki/Properties#horse_style), [`horse_color`](../wiki/Properties#horse_color), [`horse_armor`](../wiki/Properties#horse_armor), [`chestplate`](../wiki/Properties#chestplate) (1.14+)
 * **Default Properties:** None
 
 ### `iron_golem`
