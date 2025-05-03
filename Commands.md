@@ -52,6 +52,28 @@ Changes the type of an NPC. List of [All NPC Types](NPC-Types)
 - `/npc type my_npc skeleton`
 - `/npc type npc1 cow`
 
+### `/npc clone <id> <npc id>`
+
+Clones an existing NPC. This command creates a copy of the specified NPC with a new ID at the same location as the player.
+
+**Example:**
+- `/npc clone my_npc new_npc`
+- `/npc clone npc1 cloned_npc`
+
+### `/npc reloadconfig`
+
+Reloads the configuration file. This command refreshes the configuration settings for ZNPCsPlus.
+
+**Usage:**
+- `/npc reloadconfig`
+
+### `/npc version`
+
+Displays the current version of ZNPCsPlus with build information.
+
+**Usage:**
+- `/npc version`
+
 ## Location and Movement Commands
 
 ### `/npc near <distance>`
@@ -332,5 +354,13 @@ Reloads all NPCs
 
 ### `/npc storage import <importer>`
 
-Imports NPCs from the specified importer.
-Note: please refer to the [Converting](Converting) page for more information.
+Imports NPCs from the specified importer.  
+**Note: please refer to the [Converting](Converting) page for more information.**
+
+### `/npc storage migrate <from> <to> [force]`
+
+Migrates NPCs from one storage type to another. This command allows you to convert NPCs from one storage format to another.
+
+**Example:**
+- `/npc storage migrate YAML SQLITE`
+- `/npc storage migrate SQLITE YAML true` (Force migration to overwrite existing npcs with the same id)
