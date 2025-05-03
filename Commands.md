@@ -6,7 +6,7 @@ This page provides a comprehensive list of commands available in ZNPCsPlus, alon
 
 ### `/npc create <id> <type>`
 
-Creates a NPC with the specified ID and type. The `id` parameter is a unique identifier for the NPC, and the `type` parameter determines the type of the NPC. List of [All NPC Types](NPCTypes)
+Creates a NPC with the specified ID and type. The `id` parameter is a unique identifier for the NPC, and the `type` parameter determines the type of the NPC. List of [All NPC Types](NPC-Types)
 
 **Examples:**
 - `/npc create my_npc zombie`
@@ -46,7 +46,7 @@ Lists all existing NPCs.
 
 ### `/npc type <id> <type>`
 
-Changes the type of an NPC. List of [All NPC Types](NPCTypes)
+Changes the type of an NPC. List of [All NPC Types](NPC-Types)
 
 **Example:**
 - `/npc type my_npc skeleton`
