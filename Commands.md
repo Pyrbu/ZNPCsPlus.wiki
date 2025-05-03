@@ -236,7 +236,7 @@ The refresh delay is the time in seconds between each update of the hologram. Th
 
 ### `/npc property set <id> <property> <value>`
 
-Sets a property for the specified NPC to the specified value. All Properties are listed in [Properties](../Properties) page
+Sets a property for the specified NPC to the specified value. All Properties are listed in [Properties](Properties) page
 #### Note: Different NPC types have different properties available.
 
 **Example:**
